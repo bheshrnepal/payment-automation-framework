@@ -8,7 +8,7 @@ Test Tags         batch
 ${OUTPUT_FOLDER}    ${OUTPUT DIR}${/}batch_files
 
 
-*** Test Cases ***
+*** Test Cases *** 
 TC_BATCH_001 Valid ACH Batch File Passes Validation
     [Tags]    smoke    regression
     ${records}=    Generate Payment Records    count=30    payment_type=ACH
