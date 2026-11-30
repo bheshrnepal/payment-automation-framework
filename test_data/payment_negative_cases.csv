@@ -1,0 +1,7 @@
+type,amount,beneficiary,routing,swift,expected_error
+ACH,0,Acme Corp,123456789,,Amount must be greater than zero
+ACH,30000,Acme Corp,123456789,,Amount exceeds ACH limit
+ACH,500,Acme Corp,12345,,Routing number must be 9 digits
+WIRE,abc,Acme Corp,123456789,,Amount must be a number
+SWIFT,1000,Global Ltd,,AB12,SWIFT code must be 8 or 11 characters
+ACH,500,,123456789,,Beneficiary is required

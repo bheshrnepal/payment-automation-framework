@@ -1,0 +1,8 @@
+datasources:6b280f134a4736b7e512b08937377d2d1258f54c
+commandlineoptions:122a4111990aa41a64811e533b0ba10e3661a774
+suitesfrom:no-suites-from-option
+file:a064bd712f3179b62b2cdcc57dd680577803c014
+--suite Tests.Api.Payment Api Tests
+--suite Tests.Batch.Batch File Tests
+--suite Tests.Ui.Login Tests
+--suite Tests.Ui.Payment Tests
